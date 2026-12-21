@@ -18,8 +18,8 @@ stack_base = "0x801FFFF0"
 
 [framework]
 repository = "https://github.com/Alexbeav/psxrecomp.git"
-commit = "df1ae665c987e6d12d784989537d640261203010"
-tree = "c13e5f764bbb34c681c7d4bac685ed47f5a0b0e3"
+commit = "b3bb8c59cbd2446f6fd74234a0f3638ba6113e32"
+tree = "d36ec55f42da7d4f06d7525c73fa18cc58190df8"
 deterministic_build_identity_commit = "b5750bd13fb2366a13d0cf7f06ab9584bd2fd583"
 deterministic_build_identity_tree = "fd612c9effc0b400dfa867e017ceced854fe2f64"
 deterministic_link_commit = "6b74231479230e2c4d11d3e817af5d4a7739ae0b"
@@ -30,7 +30,7 @@ ci_correction_parent_commit = "e6d054de1538881cd81dcf3592de1f561afdbb5b"
 ci_correction_parent_tree = "cd6dc7efa7d3db466dc8608e7513c9039bc095be"
 release_base_commit = "afe9ab299aab0eeba1cc31f81bc4baf4e7fb2ab7"
 release_base_tree = "a9165efc45d6e865c6b9eb3637ce8d772d51662a"
-recomp_ui_commit = "5302f1fc0823afb1a9c4554036902bb5b48fd896"
+recomp_ui_commit = "47bc1d48a6bada08c22e6c251040bf167db86adb"
 license = "PolyForm Noncommercial 1.0.0"
 
 [studio]
